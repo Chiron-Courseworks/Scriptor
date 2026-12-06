@@ -105,7 +105,7 @@ Vispirms izlasiet [CONTRIBUTING.md](../../CONTRIBUTING.md): Conventional Commit 
 
 Divkārša licence: AGPL-3.0-only vai komerciālā licence (skatiet
 [LICENSE](../../LICENSE) un [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Autortiesības 2026 Matthew D. Murphy. Komerciālās licences izsniedz
+Autortiesības 2026 Chiron Courseworks LLC. Komerciālās licences izsniedz
 [Chiron Courseworks](https://chironcourseworks.com); jautājumi:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

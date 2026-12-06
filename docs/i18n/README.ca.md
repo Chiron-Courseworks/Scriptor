@@ -105,7 +105,7 @@ Llegiu primer [CONTRIBUTING.md](../../CONTRIBUTING.md): assumptes de commit en f
 
 Sota doble llicència: AGPL-3.0-only o una llicència comercial (vegeu
 [LICENSE](../../LICENSE) i [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Les llicències comercials les emet
+Copyright 2026 Chiron Courseworks LLC. Les llicències comercials les emet
 [Chiron Courseworks](https://chironcourseworks.com); consultes:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

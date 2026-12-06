@@ -105,7 +105,7 @@ Léigh [CONTRIBUTING.md](../../CONTRIBUTING.md) ar dtús: teidil Conventional Co
 
 Ceadúnaithe faoi dhá cheadúnas: AGPL-3.0-only nó ceadúnas tráchtála (féach
 [LICENSE](../../LICENSE) agus [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Cóipcheart 2026 Matthew D. Murphy. Eisítear ceadúnais thráchtála trí
+Cóipcheart 2026 Chiron Courseworks LLC. Eisítear ceadúnais thráchtála trí
 [Chiron Courseworks](https://chironcourseworks.com); fiosruithe:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

@@ -106,7 +106,7 @@ Prvo pročitajte [CONTRIBUTING.md](../../CONTRIBUTING.md): Conventional Commit n
 
 Dvostruko licencirano: AGPL-3.0-only ili komercijalna licenca (vidi
 [LICENSE](../../LICENSE) i [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Autorska prava 2026 Matthew D. Murphy. Komercijalne licence izdaje
+Autorska prava 2026 Chiron Courseworks LLC. Komercijalne licence izdaje
 [Chiron Courseworks](https://chironcourseworks.com); upiti:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

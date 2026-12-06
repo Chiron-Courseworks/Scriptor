@@ -106,7 +106,7 @@ Citește mai întâi [CONTRIBUTING.md](../../CONTRIBUTING.md): subiecte de commi
 
 Licențiat dual: AGPL-3.0-only sau o licență comercială (vezi
 [LICENSE](../../LICENSE) și [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Licențele comerciale se emit prin
+Copyright 2026 Chiron Courseworks LLC. Licențele comerciale se emit prin
 [Chiron Courseworks](https://chironcourseworks.com); solicitări:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

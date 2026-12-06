@@ -105,7 +105,7 @@ Lean primero [CONTRIBUTING.md](../../CONTRIBUTING.md): asuntos de commit según 
 
 Licencia dual: AGPL-3.0-only o una licencia comercial (consulten
 [LICENSE](../../LICENSE) y [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Las licencias comerciales las emite
+Copyright 2026 Chiron Courseworks LLC. Las licencias comerciales las emite
 [Chiron Courseworks](https://chironcourseworks.com); consultas:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

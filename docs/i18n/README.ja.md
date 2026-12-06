@@ -106,7 +106,7 @@ curl -s http://127.0.0.1:8765/ocr -H 'Content-Type: application/pdf' \
 
 AGPL-3.0-only または商用ライセンスのデュアルライセンスです
 ([LICENSE](../../LICENSE) および [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md) を参照)。
-Copyright 2026 Matthew D. Murphy。商用ライセンスは
+Copyright 2026 Chiron Courseworks LLC。商用ライセンスは
 [Chiron Courseworks](https://chironcourseworks.com) を通じて発行されます。お問い合わせ:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com)。
 

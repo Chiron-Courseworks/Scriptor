@@ -99,7 +99,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) first: Conventional Commit subjects, the
 
 Dual-licensed under AGPL-3.0-only or a commercial license (see
 [LICENSE](LICENSE) and [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Commercial licenses are issued through
+Copyright 2026 Chiron Courseworks LLC. Commercial licenses are issued through
 [Chiron Courseworks](https://chironcourseworks.com); inquiries:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

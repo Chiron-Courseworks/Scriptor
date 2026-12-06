@@ -106,7 +106,7 @@ Les [CONTRIBUTING.md](../../CONTRIBUTING.md) først: Conventional Commit-emner, 
 
 Dobbeltlisensiert under AGPL-3.0-only eller en kommersiell lisens (se
 [LICENSE](../../LICENSE) og [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Opphavsrett 2026 Matthew D. Murphy. Kommersielle lisenser utstedes gjennom
+Opphavsrett 2026 Chiron Courseworks LLC. Kommersielle lisenser utstedes gjennom
 [Chiron Courseworks](https://chironcourseworks.com); henvendelser:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

@@ -105,7 +105,7 @@ curl -s http://127.0.0.1:8765/ocr -H 'Content-Type: application/pdf' \
 
 Διπλή αδειοδότηση: AGPL-3.0-only ή εμπορική άδεια (βλ.
 [LICENSE](../../LICENSE) και [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Πνευματικά δικαιώματα 2026 Matthew D. Murphy. Οι εμπορικές άδειες εκδίδονται μέσω της
+Πνευματικά δικαιώματα 2026 Chiron Courseworks LLC. Οι εμπορικές άδειες εκδίδονται μέσω της
 [Chiron Courseworks](https://chironcourseworks.com)· αιτήματα:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

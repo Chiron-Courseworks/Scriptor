@@ -105,7 +105,7 @@ curl -s http://127.0.0.1:8765/ocr -H 'Content-Type: application/pdf' \
 
 Подвійне ліцензування: AGPL-3.0-only або комерційна ліцензія (див.
 [LICENSE](../../LICENSE) і [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Комерційні ліцензії видаються через
+Copyright 2026 Chiron Courseworks LLC. Комерційні ліцензії видаються через
 [Chiron Courseworks](https://chironcourseworks.com); із запитань:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

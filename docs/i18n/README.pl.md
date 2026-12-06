@@ -105,7 +105,7 @@ Zacznij od [CONTRIBUTING.md](../../CONTRIBUTING.md): tytuły commitów w stylu C
 
 Dostępny na podwójnej licencji: AGPL-3.0-only lub licencji komercyjnej (zob.
 [LICENSE](../../LICENSE) i [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Licencje komercyjne wydaje
+Copyright 2026 Chiron Courseworks LLC. Licencje komercyjne wydaje
 [Chiron Courseworks](https://chironcourseworks.com); zapytania:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

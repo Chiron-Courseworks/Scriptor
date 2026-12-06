@@ -105,7 +105,7 @@ Läs [CONTRIBUTING.md](../../CONTRIBUTING.md) först: Conventional Commit-ämnes
 
 Dubbellicensierad under AGPL-3.0-only eller en kommersiell licens (se
 [LICENSE](../../LICENSE) och [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Kommersiella licenser utfärdas via
+Copyright 2026 Chiron Courseworks LLC. Kommersiella licenser utfärdas via
 [Chiron Courseworks](https://chironcourseworks.com); förfrågningar:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

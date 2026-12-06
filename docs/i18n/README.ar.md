@@ -107,7 +107,7 @@ curl -s http://127.0.0.1:8765/ocr -H 'Content-Type: application/pdf' \
 
 مرخَّص بترخيص مزدوج: AGPL-3.0-only أو ترخيص تجاري (راجع
 [LICENSE](../../LICENSE) و[COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-حقوق النشر 2026 Matthew D. Murphy. تُصدَر التراخيص التجارية عبر
+حقوق النشر 2026 Chiron Courseworks LLC. تُصدَر التراخيص التجارية عبر
 [Chiron Courseworks](https://chironcourseworks.com)؛ للاستفسارات:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

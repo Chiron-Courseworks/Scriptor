@@ -105,7 +105,7 @@ Leia primeiro o [CONTRIBUTING.md](../../CONTRIBUTING.md): assuntos de commit no 
 
 Licenciado em dupla licença: AGPL-3.0-only ou uma licença comercial (veja
 [LICENSE](../../LICENSE) e [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. As licenças comerciais são emitidas pela
+Copyright 2026 Chiron Courseworks LLC. As licenças comerciais são emitidas pela
 [Chiron Courseworks](https://chironcourseworks.com); consultas:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

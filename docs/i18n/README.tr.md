@@ -105,7 +105,7 @@ Dokümantasyon (İngilizce):
 
 AGPL-3.0-only veya ticari lisans altında çifte lisanslıdır
 ([LICENSE](../../LICENSE) ve [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md) dosyalarına bakın).
-Telif hakkı 2026 Matthew D. Murphy. Ticari lisanslar
+Telif hakkı 2026 Chiron Courseworks LLC. Ticari lisanslar
 [Chiron Courseworks](https://chironcourseworks.com) aracılığıyla verilir; sorular için:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

@@ -105,7 +105,7 @@ curl -s http://127.0.0.1:8765/ocr -H 'Content-Type: application/pdf' \
 
 AGPL-3.0-only 또는 상용 라이선스의 이중 라이선스로 제공됩니다
 ([LICENSE](../../LICENSE) 및 [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md) 참조).
-Copyright 2026 Matthew D. Murphy. 상용 라이선스는
+Copyright 2026 Chiron Courseworks LLC. 상용 라이선스는
 [Chiron Courseworks](https://chironcourseworks.com)를 통해 발급되며, 문의처:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

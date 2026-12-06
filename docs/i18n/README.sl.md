@@ -105,7 +105,7 @@ Najprej preberite [CONTRIBUTING.md](../../CONTRIBUTING.md): zadeve commitov v sl
 
 Dvojna licenca: AGPL-3.0-only ali komercialna licenca (glejte
 [LICENSE](../../LICENSE) in [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Komercialne licence izdaja
+Copyright 2026 Chiron Courseworks LLC. Komercialne licence izdaja
 [Chiron Courseworks](https://chironcourseworks.com); poizvedbe:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

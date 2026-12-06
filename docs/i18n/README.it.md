@@ -106,7 +106,7 @@ Leggi prima [CONTRIBUTING.md](../../CONTRIBUTING.md): subject dei commit in stil
 
 Distribuito con doppia licenza: AGPL-3.0-only oppure licenza commerciale (vedi
 [LICENSE](../../LICENSE) e [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Le licenze commerciali sono rilasciate tramite
+Copyright 2026 Chiron Courseworks LLC. Le licenze commerciali sono rilasciate tramite
 [Chiron Courseworks](https://chironcourseworks.com); richieste:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

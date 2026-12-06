@@ -106,7 +106,7 @@ curl -s http://127.0.0.1:8765/ocr -H 'Content-Type: application/pdf' \
 
 AGPL-3.0-only অথবা একটি বাণিজ্যিক লাইসেন্সের অধীনে দ্বৈত-লাইসেন্সপ্রাপ্ত (দেখুন
 [LICENSE](../../LICENSE) ও [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md))।
-Copyright 2026 Matthew D. Murphy. বাণিজ্যিক লাইসেন্স
+Copyright 2026 Chiron Courseworks LLC. বাণিজ্যিক লাইসেন্স
 [Chiron Courseworks](https://chironcourseworks.com)-এর মাধ্যমে দেওয়া হয়; অনুসন্ধান:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com)।
 

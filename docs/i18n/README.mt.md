@@ -105,7 +105,7 @@ Aqra [CONTRIBUTING.md](../../CONTRIBUTING.md) l-ewwel: suġġetti ta' Convention
 
 Liċenzjat doppjament taħt AGPL-3.0-only jew liċenzja kummerċjali (ara
 [LICENSE](../../LICENSE) u [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Il-liċenzji kummerċjali jinħarġu permezz ta'
+Copyright 2026 Chiron Courseworks LLC. Il-liċenzji kummerċjali jinħarġu permezz ta'
 [Chiron Courseworks](https://chironcourseworks.com); mistoqsijiet:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

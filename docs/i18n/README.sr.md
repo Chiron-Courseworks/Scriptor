@@ -105,7 +105,7 @@ curl -s http://127.0.0.1:8765/ocr -H 'Content-Type: application/pdf' \
 
 Двојно лиценцирано: AGPL-3.0-only или комерцијална лиценца (погледајте
 [LICENSE](../../LICENSE) и [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Ауторско право 2026 Matthew D. Murphy. Комерцијалне лиценце издају се преко
+Ауторско право 2026 Chiron Courseworks LLC. Комерцијалне лиценце издају се преко
 [Chiron Courseworks](https://chironcourseworks.com); упити:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

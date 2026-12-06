@@ -106,7 +106,7 @@ Lesen Sie zuerst [CONTRIBUTING.md](../../CONTRIBUTING.md): Conventional-Commit-B
 
 Doppelt lizenziert unter AGPL-3.0-only oder einer kommerziellen Lizenz (siehe
 [LICENSE](../../LICENSE) und [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Kommerzielle Lizenzen werden über
+Copyright 2026 Chiron Courseworks LLC. Kommerzielle Lizenzen werden über
 [Chiron Courseworks](https://chironcourseworks.com) vergeben; Anfragen:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

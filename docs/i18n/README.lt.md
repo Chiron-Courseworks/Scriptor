@@ -105,7 +105,7 @@ Pirmiausia perskaitykite [CONTRIBUTING.md](../../CONTRIBUTING.md): Conventional 
 
 Licencijuojama pagal dvigubą licenciją: AGPL-3.0-only arba komercinė licencija (žr.
 [LICENSE](../../LICENSE) ir [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Autorių teisės 2026 Matthew D. Murphy. Komercinės licencijos išduodamos per
+Autorių teisės 2026 Chiron Courseworks LLC. Komercinės licencijos išduodamos per
 [Chiron Courseworks](https://chironcourseworks.com); užklausoms:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

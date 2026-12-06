@@ -106,7 +106,7 @@ Lees eerst [CONTRIBUTING.md](../../CONTRIBUTING.md): Conventional Commit-onderwe
 
 Dubbel gelicentieerd onder AGPL-3.0-only of een commerciële licentie (zie
 [LICENSE](../../LICENSE) en [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Commerciële licenties worden verstrekt via
+Copyright 2026 Chiron Courseworks LLC. Commerciële licenties worden verstrekt via
 [Chiron Courseworks](https://chironcourseworks.com); aanvragen:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

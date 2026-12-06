@@ -105,7 +105,7 @@ Začněte v [CONTRIBUTING.md](../../CONTRIBUTING.md): předměty commitů ve sty
 
 Dvojí licence: AGPL-3.0-only nebo komerční licence (viz
 [LICENSE](../../LICENSE) a [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Copyright 2026 Matthew D. Murphy. Komerční licence uděluje
+Copyright 2026 Chiron Courseworks LLC. Komerční licence uděluje
 [Chiron Courseworks](https://chironcourseworks.com); dotazy:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

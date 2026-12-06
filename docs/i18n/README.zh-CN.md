@@ -106,7 +106,7 @@ curl -s http://127.0.0.1:8765/ocr -H 'Content-Type: application/pdf' \
 
 采用 AGPL-3.0-only 或商业许可证双重许可(参见
 [LICENSE](../../LICENSE) 和 [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md))。
-版权所有 2026 Matthew D. Murphy。商业许可证通过
+版权所有 2026 Chiron Courseworks LLC。商业许可证通过
 [Chiron Courseworks](https://chironcourseworks.com) 颁发;咨询邮箱:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com)。
 

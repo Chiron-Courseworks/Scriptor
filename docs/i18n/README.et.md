@@ -105,7 +105,7 @@ Loe kõigepealt [CONTRIBUTING.md](../../CONTRIBUTING.md): Conventional Commit'i 
 
 Kahe litsentsiga: AGPL-3.0-only või kommertslitsents (vt
 [LICENSE](../../LICENSE) ja [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Autoriõigus 2026 Matthew D. Murphy. Kommertslitsentse väljastab
+Autoriõigus 2026 Chiron Courseworks LLC. Kommertslitsentse väljastab
 [Chiron Courseworks](https://chironcourseworks.com); päringud:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 

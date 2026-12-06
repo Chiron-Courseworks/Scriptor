@@ -106,7 +106,7 @@ Lue ensin [CONTRIBUTING.md](../../CONTRIBUTING.md): Conventional Commit -otsikot
 
 Kaksoislisensoitu: AGPL-3.0-only tai kaupallinen lisenssi (katso
 [LICENSE](../../LICENSE) ja [COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)).
-Tekijänoikeus 2026 Matthew D. Murphy. Kaupalliset lisenssit myöntää
+Tekijänoikeus 2026 Chiron Courseworks LLC. Kaupalliset lisenssit myöntää
 [Chiron Courseworks](https://chironcourseworks.com); tiedustelut:
 [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
 
